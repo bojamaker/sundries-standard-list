@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bathroom Tile Installation &mdash; Standard Sundries</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  background: #eef0f4;
+  color: #1a1e28;
+  padding: 40px 20px 60px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 920px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.10);
+}
+
+/* ── HEADER ── */
+.header {
+  background: #fff;
+  padding: 30px 44px 26px;
+  border-top: 4px solid #2a5f4f;
+  border-bottom: 1px solid #e8eaf0;
+}
+.header h1 {
+  font-size: 19px; font-weight: 600; letter-spacing: -0.1px; color: #111;
+}
+.header p {
+  font-size: 12.5px; color: #888; margin-top: 5px;
+}
+.pills { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+.pill {
+  background: #f0f4f8;
+  border: 1px solid #dde1eb;
+  border-radius: 20px; padding: 3px 12px;
+  font-size: 11.5px; color: #4a5568;
+}
+.pill.chg { background: #fef3c7; border-color: #fcd34d; color: #78350f; }
+
+/* ── TAB BAR ── */
+.tab-bar {
+  display: flex; align-items: stretch;
+  background: #f7f9fd;
+  border-bottom: 2px solid #eaecf2;
+  padding: 0 44px;
+  gap: 0;
+}
+.tab-btn {
+  display: flex; align-items: center; gap: 9px;
+  padding: 13px 20px 13px 0;
+  font-family: inherit; font-size: 13px; font-weight: 600;
+  color: #aaa; background: none; border: none; cursor: pointer;
+  border-bottom: 3px solid transparent; margin-bottom: -2px;
+  transition: color 0.15s;
+  margin-right: 28px;
+}
+.tab-btn:hover { color: #555; }
+.tab-btn.active { color: #2a5f4f; border-bottom-color: #2a5f4f; }
+.tab-btn.active .sys-badge { opacity: 1; }
+.sys-badge {
+  width: 26px; height: 26px; border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.03em;
+  color: #fff; flex-shrink: 0; opacity: 0.45;
+  transition: opacity 0.15s;
+}
+.badge-lat { background: #2a5f4f; }
+.badge-sch { background: #1a3a6e; }
+
+/* ── TAB PANELS ── */
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+/* ── CONTENT ── */
+.content { padding: 28px 44px 40px; }
+
+.vendor-line {
+  font-size: 12px; color: #999; margin-bottom: 12px;
+}
+.vendor-line strong { color: #444; }
+
+/* Sealer alert */
+.sealer-alert {
+  display: flex; align-items: baseline; gap: 6px;
+  background: #fffbea; border-left: 3px solid #ca8a04;
+  border-radius: 0 6px 6px 0;
+  padding: 8px 14px; font-size: 12px; color: #78350f;
+  margin-bottom: 16px;
+}
+.sealer-alert strong { color: #92400e; }
+
+/* ── FUNCTION TAGS ── */
+.fn {
+  display: inline-block; font-size: 10px; font-weight: 700;
+  padding: 2px 7px; border-radius: 4px;
+  letter-spacing: 0.05em; text-transform: uppercase;
+  white-space: nowrap;
+}
+.fn-underlayment  { background: #d1fae5; color: #065f46; }
+.fn-substrate     { background: #e0e7ff; color: #3730a3; }
+.fn-waterproofing { background: #dbeafe; color: #1e40af; }
+.fn-thinset       { background: #ede9fe; color: #5b21b6; }
+.fn-mudbed        { background: #fef3c7; color: #92400e; }
+.fn-sealer        { background: #fde68a; color: #78350f; }
+.fn-leveling      { background: #e0f2fe; color: #0369a1; }
+.fn-primer        { background: #f3e8ff; color: #7e22ce; }
+.fn-fasteners     { background: #f1f5f9; color: #475569; }
+.fn-tape          { background: #f1f5f9; color: #475569; }
+.fn-wpstrip       { background: #dbeafe; color: #1e40af; }
+.fn-wpacc         { background: #dbeafe; color: #1e40af; }
+
+/* ── TABLE ── */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 640px; }
+thead th {
+  background: #f5f7fa;
+  padding: 8px 13px;
+  text-align: left; font-size: 10.5px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.05em; color: #999;
+  border-bottom: 1px solid #e8eaf0;
+}
+tbody td { padding: 9px 13px; border-bottom: 1px solid #f2f4f8; vertical-align: top; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover td { background: #fafbfd; }
+tbody tr.sealer-row:hover td { background: #fef3c2; }
+
+.prod-name { font-weight: 600; color: #111; display: block; margin-bottom: 2px; }
+.prod-sub  { font-size: 11px; color: #bbb; display: block; margin-top: 3px; }
+
+.mfr-chip {
+  display: inline-block; font-size: 11px;
+  background: #f4f6fa; padding: 1px 7px;
+  border-radius: 5px; color: #555;
+}
+
+.vendor-main { color: #333; }
+.stock-tag {
+  display: inline-block; font-size: 10px; font-weight: 700;
+  padding: 1px 6px; border-radius: 5px;
+  background: #e8eaf0; color: #666;
+  text-transform: uppercase; letter-spacing: 0.04em;
+  margin-left: 5px; vertical-align: middle;
+}
+
+.alt-name { color: #555; display: block; }
+.alt-mfr  { font-size: 11px; color: #bbb; display: block; margin-top: 2px; }
+td.dash   { color: #ddd; }
+
+/* ── CHANGED SEALER ROW ── */
+tr.sealer-row td { background: #fffbeb; }
+
+.chg-tag {
+  display: inline-block; font-size: 9.5px; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 1px 6px; border-radius: 4px;
+  background: #fde68a; color: #78350f; margin-left: 6px; vertical-align: middle;
+}
+
+.sealer-cell .new-val { font-weight: 600; color: #92400e; display: block; }
+.sealer-cell .old-val {
+  font-size: 11.5px; color: #7c5222;
+  display: block; margin-top: 4px;
+}
+.sealer-cell .old-val strong { font-weight: 600; }
+
+/* ── FOOTER ── */
+.footer {
+  padding: 13px 44px;
+  background: #f7f9fd; border-top: 1px solid #eef0f5;
+  display: flex; justify-content: space-between;
+  font-size: 11px; color: #bbb;
+}
+
+@media (max-width: 640px) {
+  body { padding: 0; }
+  .page { border-radius: 0; }
+  .header, .content { padding: 24px 20px; }
+  .tab-bar { padding: 0 20px; }
+  .footer { padding: 12px 20px; flex-direction: column; gap: 4px; }
+}
+@media print {
+  body { background: #fff; padding: 0; }
+  .page { box-shadow: none; border-radius: 0; }
+  .tab-panel { display: block !important; }
+  .tab-bar { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ── HEADER ── -->
+  <div class="header">
+    <h1>Bathroom Tile Installation &mdash; Standard Sundries</h1>
+    <p>Approved setting materials by system &middot; Manufacturer &middot; Vendor &middot; Accepted substitutes</p>
+    <div class="pills">
+      <span class="pill">June 2026</span>
+      <span class="pill">Laticrete System</span>
+      <span class="pill">Schluter System</span>
+      <span class="pill chg">Sealer Change in Effect</span>
+    </div>
+  </div>
+
+  <!-- ── TAB BAR ── -->
+  <div class="tab-bar">
+    <button class="tab-btn active" data-tab="lat">
+      <div class="sys-badge badge-lat">LAT</div>
+      Laticrete System
+    </button>
+    <button class="tab-btn" data-tab="sch">
+      <div class="sys-badge badge-sch">SCH</div>
+      Schluter System
+    </button>
+  </div>
+
+  <!-- ════════════════════════════════════
+       TAB 1 — LATICRETE
+  ════════════════════════════════════ -->
+  <div id="tab-lat" class="tab-panel active">
+    <div class="content">
+
+      <div class="vendor-line">Primary vendor: <strong>C&amp;C Wholesale</strong> &nbsp;&middot;&nbsp; Exceptions noted per row</div>
+
+      <div class="sealer-alert">
+        <strong>Sealer change in effect &mdash;</strong>
+        Aqua Mix Sealer&rsquo;s Choice Gold replaced by <strong>Miracle Sealants 511 Porous Plus</strong> &middot; now sourced from Lowes (House Stock)
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:30%">Product</th>
+              <th style="width:18%">Manufacturer</th>
+              <th style="width:16%">Vendor</th>
+              <th style="width:24%">Acceptable Alternative</th>
+              <th style="width:12%">Alt. Manufacturer</th>
+            </tr>
+          </thead>
+          <tbody>
+
+            <tr>
+              <td>
+                <span class="fn fn-underlayment">Underlayment</span>
+                <span class="prod-name">STRATA_MAT&trade;</span>
+                <span class="prod-sub">Uncoupling membrane &middot; floor tile, non-wet areas &middot; 150 SF / 323 SF roll</span>
+              </td>
+              <td><span class="mfr-chip">LATICRETE Intl</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-substrate">Substrate</span>
+                <span class="prod-name">TRITON Backer Board 1/2&quot;</span>
+                <span class="prod-sub">MgO cement tile backer board &middot; 3&prime;&times;5&prime;</span>
+              </td>
+              <td><span class="mfr-chip">MiTek / Triton MgO</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td><span class="alt-name">HardieBacker 1/2&quot;</span><span class="alt-mfr">James Hardie</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-fasteners">Fasteners</span>
+                <span class="prod-name">Backer-On Screws #9 &times; 1-1/4&quot;</span>
+                <span class="prod-sub">Serrated flat head, star drive &middot; cement board</span>
+              </td>
+              <td><span class="mfr-chip">Backer-On</span></td>
+              <td><span class="vendor-main">Home Depot</span><span class="stock-tag">Stock</span></td>
+              <td><span class="alt-name">Backer-On #9 &times; 1-5/8&quot;</span><span class="alt-mfr">Backer-On</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-tape">Joint Tape</span>
+                <span class="prod-name">Fiberglass Mesh Tape 2&quot;&times;200&prime;</span>
+                <span class="prod-sub">Joint reinforcement &middot; TT33WB200</span>
+              </td>
+              <td><span class="mfr-chip">Various</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-mudbed">Mud Bed</span>
+                <span class="prod-name">209 Floor Mud Mortar Bed</span>
+                <span class="prod-sub">Pre-blended portland cement &amp; sand &middot; mortar bed installations</span>
+              </td>
+              <td><span class="mfr-chip">LATICRETE Intl</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td><span class="alt-name">MAPEI 4-to-1 Mud Bed Mix</span><span class="alt-mfr">MAPEI Corporation</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-thinset">Thinset</span>
+                <span class="prod-name">LHT PLUS White 50 lb</span>
+                <span class="prod-sub">Large &amp; heavy tile polymer-modified mortar</span>
+              </td>
+              <td><span class="mfr-chip">LATICRETE Intl</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-waterproofing">Waterproofing</span>
+                <span class="prod-name">HYDRO BARRIER&trade; PLUS 3.5 gal</span>
+                <span class="prod-sub">Liquid-applied waterproofing membrane &middot; wet areas</span>
+              </td>
+              <td><span class="mfr-chip">LATICRETE Intl</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td><span class="alt-name">HYDRO BAN&reg; 5 gal</span><span class="alt-mfr">LATICRETE Intl</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr class="sealer-row">
+              <td class="sealer-cell">
+                <span class="fn fn-sealer">Sealer</span>
+                <span class="new-val">511 Porous Plus <span class="chg-tag">Changed</span></span>
+                <span class="old-val"><strong>Previously:</strong> Aqua Mix Sealer&rsquo;s Choice Gold</span>
+                <span class="prod-sub">Penetrating tile &amp; grout sealer</span>
+              </td>
+              <td class="sealer-cell">
+                <span class="new-val"><span class="mfr-chip" style="background:#fde68a;color:#78350f;">Miracle / Rust-Oleum</span></span>
+                <span class="old-val"><strong>Previously:</strong> Custom Building Products</span>
+              </td>
+              <td class="sealer-cell">
+                <span class="new-val">Lowes<span class="stock-tag">Stock</span></span>
+                <span class="old-val"><strong>Previously:</strong> C&amp;C Wholesale</span>
+              </td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-leveling">Self-Leveling</span>
+                <span class="prod-name">NXT&reg; LEVEL PLUS 50 lb</span>
+                <span class="prod-sub">Fiber-reinforced self-leveling cement underlayment</span>
+              </td>
+              <td><span class="mfr-chip">LATICRETE Intl</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td><span class="alt-name">MAPEI Novoplan 2+ 50 lb</span><span class="alt-mfr">MAPEI Corporation</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-primer">Primer</span>
+                <span class="prod-name">NXT PRIMER PLUS</span>
+                <span class="prod-sub">Primer for self-leveling over porous substrates</span>
+              </td>
+              <td><span class="mfr-chip">LATICRETE Intl</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td><span class="alt-name">MAPEI Primer L 1 gal</span><span class="alt-mfr">MAPEI Corporation</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════
+       TAB 2 — SCHLUTER
+  ════════════════════════════════════ -->
+  <div id="tab-sch" class="tab-panel">
+    <div class="content">
+
+      <div class="vendor-line">Primary vendor: <strong>Professional Flooring Supplies</strong> &nbsp;&middot;&nbsp; Exceptions noted per row</div>
+
+      <div class="sealer-alert">
+        <strong>Sealer change in effect &mdash;</strong>
+        Aqua Mix Sealer&rsquo;s Choice Gold replaced by <strong>Miracle Sealants 511 Porous Plus</strong> &middot; now sourced from Lowes (House Stock)
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:30%">Product</th>
+              <th style="width:18%">Manufacturer</th>
+              <th style="width:16%">Vendor</th>
+              <th style="width:24%">Acceptable Alternative</th>
+              <th style="width:12%">Alt. Manufacturer</th>
+            </tr>
+          </thead>
+          <tbody>
+
+            <tr>
+              <td>
+                <span class="fn fn-underlayment">Underlayment</span>
+                <span class="prod-name">DITRA-XL 5/16&quot; Membrane</span>
+                <span class="prod-sub">Uncoupling membrane &middot; floor tile, non-wet areas</span>
+              </td>
+              <td><span class="mfr-chip">Schluter Systems</span></td>
+              <td><span class="vendor-main">Prof. Flooring Supplies</span></td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-substrate">Substrate</span>
+                <span class="prod-name">TRITON Backer Board 1/2&quot;</span>
+                <span class="prod-sub">MgO cement tile backer board &middot; 3&prime;&times;5&prime;</span>
+              </td>
+              <td><span class="mfr-chip">MiTek / Triton MgO</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td><span class="alt-name">HardieBacker 1/2&quot;</span><span class="alt-mfr">James Hardie</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-fasteners">Fasteners</span>
+                <span class="prod-name">KERDI-BOARD Screws + Washers</span>
+                <span class="prod-sub">Panel fasteners &middot; 100 ct each &middot; 1-5/8&quot;</span>
+              </td>
+              <td><span class="mfr-chip">Schluter Systems</span></td>
+              <td><span class="vendor-main">Prof. Flooring Supplies</span></td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-wpstrip">WP Strip</span>
+                <span class="prod-name">KERDI-BAND 5&quot; Strip 98&prime;5&quot;</span>
+                <span class="prod-sub">Waterproofing strip &middot; joints &amp; floor/wall transitions</span>
+              </td>
+              <td><span class="mfr-chip">Schluter Systems</span></td>
+              <td><span class="vendor-main">Prof. Flooring Supplies</span></td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-mudbed">Mud Bed</span>
+                <span class="prod-name">MAPEI 4-to-1 Mud Bed Mix</span>
+                <span class="prod-sub">Pre-blended portland cement &amp; sand &middot; mortar bed installations</span>
+              </td>
+              <td><span class="mfr-chip">MAPEI Corporation</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td><span class="alt-name">LATICRETE 209 Floor Mud</span><span class="alt-mfr">LATICRETE Intl</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-thinset">Thinset</span>
+                <span class="prod-name">ALL-SET&reg; 50 lb White</span>
+                <span class="prod-sub">Modified thin-set optimized for Schluter membranes &amp; boards</span>
+              </td>
+              <td><span class="mfr-chip">Schluter Systems</span></td>
+              <td><span class="vendor-main">Prof. Flooring Supplies</span></td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-waterproofing">Waterproofing</span>
+                <span class="prod-name">KERDI Membrane 323 SF</span>
+                <span class="prod-sub">Sheet waterproofing membrane &middot; wet areas &middot; 6&prime;7&quot;&times;49&prime;2.5&quot;</span>
+              </td>
+              <td><span class="mfr-chip">Schluter Systems</span></td>
+              <td><span class="vendor-main">Prof. Flooring Supplies</span></td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr class="sealer-row">
+              <td class="sealer-cell">
+                <span class="fn fn-sealer">Sealer</span>
+                <span class="new-val">511 Porous Plus <span class="chg-tag">Changed</span></span>
+                <span class="old-val"><strong>Previously:</strong> Aqua Mix Sealer&rsquo;s Choice Gold</span>
+                <span class="prod-sub">Penetrating tile &amp; grout sealer</span>
+              </td>
+              <td class="sealer-cell">
+                <span class="new-val"><span class="mfr-chip" style="background:#fde68a;color:#78350f;">Miracle / Rust-Oleum</span></span>
+                <span class="old-val"><strong>Previously:</strong> Custom Building Products</span>
+              </td>
+              <td class="sealer-cell">
+                <span class="new-val">Lowes<span class="stock-tag">Stock</span></span>
+                <span class="old-val"><strong>Previously:</strong> C&amp;C Wholesale</span>
+              </td>
+              <td class="dash">&mdash;</td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-leveling">Self-Leveling</span>
+                <span class="prod-name">NXT&reg; LEVEL PLUS 50 lb</span>
+                <span class="prod-sub">Fiber-reinforced self-leveling cement underlayment</span>
+              </td>
+              <td><span class="mfr-chip">LATICRETE Intl</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td><span class="alt-name">MAPEI Novoplan 2+ 50 lb</span><span class="alt-mfr">MAPEI Corporation</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+            <tr>
+              <td>
+                <span class="fn fn-primer">Primer</span>
+                <span class="prod-name">NXT PRIMER PLUS</span>
+                <span class="prod-sub">Primer for self-leveling over porous substrates</span>
+              </td>
+              <td><span class="mfr-chip">LATICRETE Intl</span></td>
+              <td><span class="vendor-main">C&amp;C Wholesale</span></td>
+              <td><span class="alt-name">MAPEI Primer L 1 gal</span><span class="alt-mfr">MAPEI Corporation</span></td>
+              <td class="dash">&mdash;</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top:14px; padding:9px 14px; background:#f0f4f8; border-radius:6px; font-size:12px; color:#4a5568; border:1px solid #d0d5e0;">
+        Corner packs, pipe seals, and other waterproofing accessories are requested directly by the PM and are <em>not</em> part of the standard sundries set &mdash; quantities and types vary scope by scope.
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <div class="footer">
+    <span>Bathroom Tile Installation &mdash; Standard Sundries &middot; June 2026</span>
+    <span>For internal use only</span>
+  </div>
+
+</div>
+
+<script>
+document.querySelectorAll('.tab-btn').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+    document.querySelectorAll('.tab-panel').forEach(function(p) { p.classList.remove('active'); });
+    btn.classList.add('active');
+    document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
